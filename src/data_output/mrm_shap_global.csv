@@ -1,0 +1,85 @@
+Periodo;Variable;Variable_Etiqueta;Mean_Abs_SHAP;Peso_Relativo_Pct
+2026-01;edad;Edad del Titular;0,1748;0,1077
+2026-01;antiguedad_laboral_meses;Antigüedad Laboral;0,0956;0,0589
+2026-01;ingreso_mensual_usd;Ingreso Mensual;0,0703;0,0433
+2026-01;carga_financiera;Carga Financiera (Deuda/Ingreso);0,3862;0,2379
+2026-01;uso_linea_credito;Uso de Línea de Crédito (%);0,2891;0,1781
+2026-01;consultas_buro_6m;Consultas en Buró (6m);0,2121;0,1307
+2026-01;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3955;0,2436
+2026-02;edad;Edad del Titular;0,1544;0,0969
+2026-02;antiguedad_laboral_meses;Antigüedad Laboral;0,0962;0,0603
+2026-02;ingreso_mensual_usd;Ingreso Mensual;0,071;0,0445
+2026-02;carga_financiera;Carga Financiera (Deuda/Ingreso);0,3322;0,2084
+2026-02;uso_linea_credito;Uso de Línea de Crédito (%);0,3141;0,197
+2026-02;consultas_buro_6m;Consultas en Buró (6m);0,2031;0,1274
+2026-02;dias_mora_max_12m;Mora Máxima Histórica (12m);0,4229;0,2653
+2026-03;edad;Edad del Titular;0,161;0,1017
+2026-03;antiguedad_laboral_meses;Antigüedad Laboral;0,0975;0,0616
+2026-03;ingreso_mensual_usd;Ingreso Mensual;0,0713;0,0451
+2026-03;carga_financiera;Carga Financiera (Deuda/Ingreso);0,3803;0,2403
+2026-03;uso_linea_credito;Uso de Línea de Crédito (%);0,3057;0,1932
+2026-03;consultas_buro_6m;Consultas en Buró (6m);0,2095;0,1324
+2026-03;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3569;0,2256
+2026-04;edad;Edad del Titular;0,1474;0,0965
+2026-04;antiguedad_laboral_meses;Antigüedad Laboral;0,0875;0,0573
+2026-04;ingreso_mensual_usd;Ingreso Mensual;0,073;0,0478
+2026-04;carga_financiera;Carga Financiera (Deuda/Ingreso);0,3672;0,2404
+2026-04;uso_linea_credito;Uso de Línea de Crédito (%);0,2983;0,1953
+2026-04;consultas_buro_6m;Consultas en Buró (6m);0,2156;0,1411
+2026-04;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3387;0,2217
+2026-05;edad;Edad del Titular;0,1521;0,0982
+2026-05;antiguedad_laboral_meses;Antigüedad Laboral;0,0902;0,0582
+2026-05;ingreso_mensual_usd;Ingreso Mensual;0,0693;0,0447
+2026-05;carga_financiera;Carga Financiera (Deuda/Ingreso);0,3747;0,242
+2026-05;uso_linea_credito;Uso de Línea de Crédito (%);0,2852;0,1841
+2026-05;consultas_buro_6m;Consultas en Buró (6m);0,1992;0,1286
+2026-05;dias_mora_max_12m;Mora Máxima Histórica (12m);0,378;0,2441
+2026-06;edad;Edad del Titular;0,1448;0,0923
+2026-06;antiguedad_laboral_meses;Antigüedad Laboral;0,0969;0,0617
+2026-06;ingreso_mensual_usd;Ingreso Mensual;0,0731;0,0466
+2026-06;carga_financiera;Carga Financiera (Deuda/Ingreso);0,3685;0,2349
+2026-06;uso_linea_credito;Uso de Línea de Crédito (%);0,286;0,1823
+2026-06;consultas_buro_6m;Consultas en Buró (6m);0,2052;0,1308
+2026-06;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3944;0,2514
+2026-07;edad;Edad del Titular;0,161;0,1013
+2026-07;antiguedad_laboral_meses;Antigüedad Laboral;0,0839;0,0528
+2026-07;ingreso_mensual_usd;Ingreso Mensual;0,079;0,0497
+2026-07;carga_financiera;Carga Financiera (Deuda/Ingreso);0,379;0,2385
+2026-07;uso_linea_credito;Uso de Línea de Crédito (%);0,3049;0,1919
+2026-07;consultas_buro_6m;Consultas en Buró (6m);0,2095;0,1319
+2026-07;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3718;0,234
+2026-08;edad;Edad del Titular;0,175;0,1138
+2026-08;antiguedad_laboral_meses;Antigüedad Laboral;0,0808;0,0525
+2026-08;ingreso_mensual_usd;Ingreso Mensual;0,072;0,0468
+2026-08;carga_financiera;Carga Financiera (Deuda/Ingreso);0,3773;0,2453
+2026-08;uso_linea_credito;Uso de Línea de Crédito (%);0,3087;0,2007
+2026-08;consultas_buro_6m;Consultas en Buró (6m);0,2041;0,1327
+2026-08;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3202;0,2082
+2026-09;edad;Edad del Titular;0,1775;0,1119
+2026-09;antiguedad_laboral_meses;Antigüedad Laboral;0,0885;0,0558
+2026-09;ingreso_mensual_usd;Ingreso Mensual;0,069;0,0435
+2026-09;carga_financiera;Carga Financiera (Deuda/Ingreso);0,4366;0,2753
+2026-09;uso_linea_credito;Uso de Línea de Crédito (%);0,2983;0,188
+2026-09;consultas_buro_6m;Consultas en Buró (6m);0,2231;0,1406
+2026-09;dias_mora_max_12m;Mora Máxima Histórica (12m);0,2934;0,1849
+2026-10;edad;Edad del Titular;0,1922;0,1113
+2026-10;antiguedad_laboral_meses;Antigüedad Laboral;0,0817;0,0473
+2026-10;ingreso_mensual_usd;Ingreso Mensual;0,0803;0,0465
+2026-10;carga_financiera;Carga Financiera (Deuda/Ingreso);0,4839;0,2802
+2026-10;uso_linea_credito;Uso de Línea de Crédito (%);0,2981;0,1726
+2026-10;consultas_buro_6m;Consultas en Buró (6m);0,2274;0,1317
+2026-10;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3631;0,2103
+2026-11;edad;Edad del Titular;0,1909;0,1098
+2026-11;antiguedad_laboral_meses;Antigüedad Laboral;0,0891;0,0513
+2026-11;ingreso_mensual_usd;Ingreso Mensual;0,0902;0,0519
+2026-11;carga_financiera;Carga Financiera (Deuda/Ingreso);0,4663;0,2682
+2026-11;uso_linea_credito;Uso de Línea de Crédito (%);0,3326;0,1913
+2026-11;consultas_buro_6m;Consultas en Buró (6m);0,2474;0,1423
+2026-11;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3217;0,1851
+2026-12;edad;Edad del Titular;0,1974;0,1133
+2026-12;antiguedad_laboral_meses;Antigüedad Laboral;0,0966;0,0554
+2026-12;ingreso_mensual_usd;Ingreso Mensual;0,0868;0,0498
+2026-12;carga_financiera;Carga Financiera (Deuda/Ingreso);0,4676;0,2683
+2026-12;uso_linea_credito;Uso de Línea de Crédito (%);0,2839;0,1629
+2026-12;consultas_buro_6m;Consultas en Buró (6m);0,2367;0,1358
+2026-12;dias_mora_max_12m;Mora Máxima Histórica (12m);0,3736;0,2144
